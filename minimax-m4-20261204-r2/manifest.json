@@ -4,7 +4,7 @@
   "model": "MiniMax-M4",
   "bank_id": "model-evaluation-20260815",
   "question_bank_revision": "7f3a6f8ca05550f1c91ce6e8b55db225c108b1a0",
-  "generated_at": "2026-12-04T16:14:19.883015+00:00",
+  "generated_at": "2026-12-04T16:42:44.880893+00:00",
   "requested_reasoning_effort": "max",
   "effective_reasoning_effort": "unconfirmed_no_upstream_echo",
   "extraction_policy": "mechanical-only-no-code-repair",
@@ -427,7 +427,11 @@
       "extraction_policy": "mechanical-only-no-code-repair"
     },
     "coding-c07": {
-      "status": "protocol_recovery_running",
+      "status": "complete_response",
+      "run_id": "20261204T161243869073Z-cc3d8bed",
+      "request_id": "cc3d8bedd84a4437be47a31b1885f431",
+      "protocol": "anthropic_messages",
+      "source_answer_sha256": "c68aad27219034340a2b8bc21a2630a2572b9d10873e8d90aff654f959713374",
       "attempt_history": [
         {
           "run_id": "20261204T054133880789Z-22e7ee6e",
@@ -444,22 +448,38 @@
           "error_type": "incomplete_stream",
           "http_status": 200,
           "protocol": null
+        },
+        {
+          "run_id": "20261204T161243869073Z-cc3d8bed",
+          "request_id": "cc3d8bedd84a4437be47a31b1885f431",
+          "status": "success",
+          "error_type": null,
+          "http_status": 200,
+          "protocol": "anthropic_messages"
         }
       ],
       "official_score": null,
-      "partial_run_id": "20261204T153515280483Z-29e71c77",
-      "partial_request_id": "99c6923ecf5541328de09fb24c15c638",
-      "partial_answer_sha256": "d4b679e5d58491078456618de72fce5ca42a745d955c48eec1c7684230f9fe8c",
-      "partial_artifact_complete": false,
-      "recorded_error_type": "incomplete_stream",
-      "upstream_error": {
-        "type": "server_error",
-        "message": "unknown error, 999 (1000)",
-        "http_code": "500"
-      }
+      "task": "coding-c07",
+      "response_sha256": "c68aad27219034340a2b8bc21a2630a2572b9d10873e8d90aff654f959713374",
+      "artifact": "index.html",
+      "artifact_sha256": "fbd54ccf13d946317f5b46029462e36c2964214298e895f0010ad5c4018943ea",
+      "artifact_type": "html",
+      "mechanical_extraction": true,
+      "model_code_modified": false,
+      "html_document_closed": true,
+      "script_syntax_checks": [
+        {
+          "script_index": 2,
+          "status": "passed",
+          "error": null
+        }
+      ],
+      "browser_runtime_review": "pending",
+      "artifact_file": "index.html",
+      "extraction_policy": "mechanical-only-no-code-repair"
     },
     "coding-c08": {
-      "status": "protocol_recovery_running",
+      "status": "technical_failure",
       "attempt_history": [
         {
           "run_id": "20261204T054133880789Z-22e7ee6e",
@@ -476,19 +496,23 @@
           "error_type": "incomplete_stream",
           "http_status": 200,
           "protocol": null
+        },
+        {
+          "run_id": "20261204T161243870033Z-ee052ffa",
+          "request_id": "ee052ffa20394909b767da8c37631a92",
+          "status": "failed",
+          "error_type": "incomplete_stream",
+          "http_status": 200,
+          "protocol": "anthropic_messages"
         }
       ],
       "official_score": null,
-      "partial_run_id": "20261204T153515280462Z-b4f58be4",
-      "partial_request_id": "8da4e5c5679e4dc59968b44ff48a7325",
-      "partial_answer_sha256": "5c640aee004cebb1e6a552f375a8301683e4cf4cd7c9808f88501b2683ee379b",
+      "partial_run_id": "20261204T161243870033Z-ee052ffa",
+      "partial_request_id": "ee052ffa20394909b767da8c37631a92",
+      "partial_answer_sha256": "cc52a7319a9e537accb42a8f519aa119a896a4615b79d2d95b4d5e8f9f990eed",
       "partial_artifact_complete": false,
       "recorded_error_type": "incomplete_stream",
-      "upstream_error": {
-        "type": "server_error",
-        "message": "unknown error, 999 (1000)",
-        "http_code": "500"
-      }
+      "upstream_error": null
     },
     "multimodal-mm01": {
       "status": "complete_response",
