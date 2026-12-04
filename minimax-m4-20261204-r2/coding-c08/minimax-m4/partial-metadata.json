@@ -1,5 +1,5 @@
 {
-  "status": "technical_failure",
+  "status": "protocol_recovery_running",
   "attempt_history": [
     {
       "run_id": "20261204T054133880789Z-22e7ee6e",

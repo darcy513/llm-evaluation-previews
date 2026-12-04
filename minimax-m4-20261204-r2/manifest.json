@@ -4,7 +4,7 @@
   "model": "MiniMax-M4",
   "bank_id": "model-evaluation-20260815",
   "question_bank_revision": "7f3a6f8ca05550f1c91ce6e8b55db225c108b1a0",
-  "generated_at": "2026-12-04T16:42:44.880893+00:00",
+  "generated_at": "2026-12-04T17:07:18.854464+00:00",
   "requested_reasoning_effort": "max",
   "effective_reasoning_effort": "unconfirmed_no_upstream_echo",
   "extraction_policy": "mechanical-only-no-code-repair",
@@ -474,12 +474,17 @@
           "error": null
         }
       ],
-      "browser_runtime_review": "pending",
+      "browser_runtime_review": "partial_interaction_review",
+      "core_function_status": "partial",
+      "reviewed_at": "2026-12-05",
+      "known_defects": [
+        "Route YUL -> PAR references a missing city and is skipped"
+      ],
       "artifact_file": "index.html",
       "extraction_policy": "mechanical-only-no-code-repair"
     },
     "coding-c08": {
-      "status": "technical_failure",
+      "status": "protocol_recovery_running",
       "attempt_history": [
         {
           "run_id": "20261204T054133880789Z-22e7ee6e",

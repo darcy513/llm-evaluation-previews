@@ -1,0 +1,22 @@
+{
+  "original_code_modified": false,
+  "city_count": 110,
+  "route_count": 247,
+  "retained_route_count": 246,
+  "checks": {
+    "city_ids_unique": true,
+    "coordinates_in_range": true,
+    "metric_anchor_series_valid": true,
+    "all_route_endpoints_present": false
+  },
+  "missing_route_endpoints": [
+    {
+      "from": "YUL",
+      "to": "PAR",
+      "missing": [
+        "YUL"
+      ]
+    }
+  ],
+  "scope": "Original literal data only; does not replace browser interaction review."
+}

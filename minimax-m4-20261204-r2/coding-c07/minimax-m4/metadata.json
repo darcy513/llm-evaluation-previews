@@ -46,7 +46,12 @@
       "error": null
     }
   ],
-  "browser_runtime_review": "pending",
+  "browser_runtime_review": "partial_interaction_review",
+  "core_function_status": "partial",
+  "reviewed_at": "2026-12-05",
+  "known_defects": [
+    "Route YUL -> PAR references a missing city and is skipped"
+  ],
   "artifact_file": "index.html",
   "extraction_policy": "mechanical-only-no-code-repair"
 }
