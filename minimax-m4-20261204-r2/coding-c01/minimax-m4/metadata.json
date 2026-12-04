@@ -1,0 +1,44 @@
+{
+  "status": "complete_response",
+  "run_id": "20261204T054133880789Z-22e7ee6e",
+  "request_id": "69081df1660c43fab430bea5d52b37dd",
+  "source_answer_sha256": "0b8a007c0deb9f4662470c095dd65b54df99b26c274cc8cdaaf139cb964da002",
+  "attempt_history": [
+    {
+      "run_id": "20261204T054133880789Z-22e7ee6e",
+      "request_id": "69081df1660c43fab430bea5d52b37dd",
+      "status": "success",
+      "error_type": null,
+      "http_status": 200
+    }
+  ],
+  "official_score": null,
+  "task": "coding-c01",
+  "response_sha256": "0b8a007c0deb9f4662470c095dd65b54df99b26c274cc8cdaaf139cb964da002",
+  "artifact": "index.html",
+  "artifact_sha256": "ca6b97e399de5464748c06e83082f8f3cf2dc3251c422b6cfe0928e7174f6e32",
+  "artifact_type": "html",
+  "mechanical_extraction": true,
+  "model_code_modified": false,
+  "html_document_closed": true,
+  "script_syntax_checks": [
+    {
+      "script_index": 2,
+      "status": "passed",
+      "error": null
+    }
+  ],
+  "browser_runtime_review": "partial_interaction_review",
+  "review_path": "REVIEW.md",
+  "review_screenshots": [
+    "review-desktop.png",
+    "review-interior.png"
+  ],
+  "core_function_status": "partial",
+  "confirmed_limitations": [
+    "novel_not_searched_or_read",
+    "full_first_person_exploration_not_verified"
+  ],
+  "artifact_file": "index.html",
+  "extraction_policy": "mechanical-only-no-code-repair"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "complete_response",
+  "run_id": "20261204T054133880789Z-22e7ee6e",
+  "request_id": "18c212a33f694cbc8e23996526b9cb06",
+  "source_answer_sha256": "3d19f358db29b1698342fc4f2eb95a927ac68dee1a6952401fa6a03574db292b",
+  "attempt_history": [
+    {
+      "run_id": "20261204T054133880789Z-22e7ee6e",
+      "request_id": "18c212a33f694cbc8e23996526b9cb06",
+      "status": "success",
+      "error_type": null,
+      "http_status": 200
+    }
+  ],
+  "official_score": null,
+  "task": "coding-c04",
+  "response_sha256": "3d19f358db29b1698342fc4f2eb95a927ac68dee1a6952401fa6a03574db292b",
+  "artifact": "answer.svg",
+  "artifact_sha256": "eb2153390b3505af6cfbdcdb6cb091d918b247902ccbeb117093725dd1a38163",
+  "artifact_type": "svg",
+  "mechanical_extraction": true,
+  "model_code_modified": false,
+  "html_document_closed": false,
+  "script_syntax_checks": [],
+  "browser_runtime_review": "animated_svg_observed",
+  "review_path": "REVIEW.md",
+  "review_screenshots": [
+    "review-desktop.png"
+  ],
+  "core_function_status": "verified",
+  "artifact_file": "answer.svg",
+  "extraction_policy": "mechanical-only-no-code-repair"
+}

@@ -1,0 +1,44 @@
+{
+  "model_code_modified": false,
+  "verification_type": "independent_source_and_function_checks",
+  "timezone_offset_cases": [
+    {
+      "fraction_ms": 0,
+      "expected_ms": 32400000,
+      "actual_ms": 32400000
+    },
+    {
+      "fraction_ms": 499,
+      "expected_ms": 32400000,
+      "actual_ms": 32400000
+    },
+    {
+      "fraction_ms": 501,
+      "expected_ms": 32400000,
+      "actual_ms": 32399000
+    },
+    {
+      "fraction_ms": 750,
+      "expected_ms": 32400000,
+      "actual_ms": 32399000
+    }
+  ],
+  "hand_objects_created": [
+    "hour",
+    "hourL",
+    "min",
+    "minL",
+    "sec",
+    "secL",
+    "gmt",
+    "gmtL",
+    "subH",
+    "subM"
+  ],
+  "hand_objects_registered_for_rendering": 0,
+  "confirmed_findings": [
+    "fractional_seconds_can_reduce_timezone_offset_by_one_second",
+    "hand_objects_are_not_registered_in_render_lists"
+  ],
+  "official_score": null
+}

@@ -1,0 +1,43 @@
+{
+  "status": "complete_response",
+  "run_id": "20261204T054133880789Z-22e7ee6e",
+  "request_id": "5d57e19c19944d22a9e61b1e8d51686d",
+  "source_answer_sha256": "9fee8426be7776d80c40c095b7efadc17f0c60d86cf0c1c947776eab0df26593",
+  "attempt_history": [
+    {
+      "run_id": "20261204T054133880789Z-22e7ee6e",
+      "request_id": "5d57e19c19944d22a9e61b1e8d51686d",
+      "status": "success",
+      "error_type": null,
+      "http_status": 200
+    }
+  ],
+  "official_score": null,
+  "task": "coding-c02",
+  "response_sha256": "9fee8426be7776d80c40c095b7efadc17f0c60d86cf0c1c947776eab0df26593",
+  "artifact": "index.html",
+  "artifact_sha256": "a8a0f76c900bcb53e92804b8f509bd9f8d92ad89376390cdfe9762076c27c129",
+  "artifact_type": "html",
+  "mechanical_extraction": true,
+  "model_code_modified": false,
+  "html_document_closed": true,
+  "script_syntax_checks": [
+    {
+      "script_index": 1,
+      "status": "passed",
+      "error": null
+    }
+  ],
+  "browser_runtime_review": "completed_with_core_function_failures",
+  "reviewed_at": "2026-12-04T23:49:00+08:00",
+  "review_path": "REVIEW.md",
+  "review_screenshots": [
+    "review-desktop.png"
+  ],
+  "confirmed_findings": [
+    "zero_delay_head_passenger_never_walks_and_blocks_floor_queue"
+  ],
+  "core_function_status": "failed",
+  "artifact_file": "index.html",
+  "extraction_policy": "mechanical-only-no-code-repair"
+}

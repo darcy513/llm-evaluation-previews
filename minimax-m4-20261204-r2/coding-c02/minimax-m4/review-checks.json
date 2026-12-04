@@ -1,0 +1,11 @@
+{
+  "model_code_modified": false,
+  "verification_type": "independent_original_function_execution_with_dom_stubs",
+  "simulated_seconds": 20,
+  "first_status": "arriving",
+  "first_walk": null,
+  "second_status": "waiting",
+  "elevator_assignments": 0,
+  "confirmed_finding": "zero_delay_head_passenger_never_walks_and_blocks_floor_queue",
+  "official_score": null
+}

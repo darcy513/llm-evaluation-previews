@@ -1,0 +1,29 @@
+{
+  "model_code_modified": false,
+  "verification_type": "independent_original_physics_and_leaderboard_execution",
+  "insertion_ranks": [
+    1,
+    1,
+    2,
+    1
+  ],
+  "ordered_names": "DBCA",
+  "retained_count": 10,
+  "retained_last": "X5",
+  "physics_test": {
+    "wind": 0,
+    "motion": 0,
+    "target_count": 4,
+    "hit_count": 4,
+    "shots": 4,
+    "finished": true,
+    "final_time": 1.32442435778235
+  },
+  "model_selftest_result": "12/14",
+  "model_selftest_failures": [
+    "expects_a_previous_insertion_result_to_update_after_a_later_insertion",
+    "expects_20_seconds_to_rank_below_30_seconds"
+  ],
+  "full_live_browser_round_verified": false,
+  "official_score": null
+}
