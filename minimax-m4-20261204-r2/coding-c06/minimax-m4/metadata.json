@@ -2,6 +2,7 @@
   "status": "complete_response",
   "run_id": "20261204T054133880789Z-22e7ee6e",
   "request_id": "a1157b4c3cf143f7b89a4ca50bb95ecb",
+  "protocol": "chat_completions",
   "source_answer_sha256": "ed7876a9f9621c21bc5025c45cab178257bd9c567e2cd34d8939f4c57a2d0129",
   "attempt_history": [
     {
@@ -9,7 +10,8 @@
       "request_id": "a1157b4c3cf143f7b89a4ca50bb95ecb",
       "status": "success",
       "error_type": null,
-      "http_status": 200
+      "http_status": 200,
+      "protocol": null
     }
   ],
   "official_score": null,

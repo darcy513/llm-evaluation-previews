@@ -1,0 +1,32 @@
+{
+  "status": "protocol_recovery_running",
+  "attempt_history": [
+    {
+      "run_id": "20261204T054133880789Z-22e7ee6e",
+      "request_id": "25410c881e3f4423b0638223bad16cf2",
+      "status": "failed",
+      "error_type": "stream_read_error",
+      "http_status": 200,
+      "protocol": null
+    },
+    {
+      "run_id": "20261204T153515280462Z-b4f58be4",
+      "request_id": "8da4e5c5679e4dc59968b44ff48a7325",
+      "status": "failed",
+      "error_type": "incomplete_stream",
+      "http_status": 200,
+      "protocol": null
+    }
+  ],
+  "official_score": null,
+  "partial_run_id": "20261204T153515280462Z-b4f58be4",
+  "partial_request_id": "8da4e5c5679e4dc59968b44ff48a7325",
+  "partial_answer_sha256": "5c640aee004cebb1e6a552f375a8301683e4cf4cd7c9808f88501b2683ee379b",
+  "partial_artifact_complete": false,
+  "recorded_error_type": "incomplete_stream",
+  "upstream_error": {
+    "type": "server_error",
+    "message": "unknown error, 999 (1000)",
+    "http_code": "500"
+  }
+}

@@ -4,7 +4,7 @@
   "model": "MiniMax-M4",
   "bank_id": "model-evaluation-20260815",
   "question_bank_revision": "7f3a6f8ca05550f1c91ce6e8b55db225c108b1a0",
-  "generated_at": "2026-12-04T15:55:56.859521+00:00",
+  "generated_at": "2026-12-04T16:14:19.883015+00:00",
   "requested_reasoning_effort": "max",
   "effective_reasoning_effort": "unconfirmed_no_upstream_echo",
   "extraction_policy": "mechanical-only-no-code-repair",
@@ -16,6 +16,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "5b6ef49da4cd4380adeabcfeb2353670",
+      "protocol": "chat_completions",
       "source_answer_sha256": "7da0924b7fd8077ea4a7c8e2b067d6f573704838fa88f901a4579cd0d83e184e",
       "attempt_history": [
         {
@@ -23,7 +24,8 @@
           "request_id": "5b6ef49da4cd4380adeabcfeb2353670",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -32,6 +34,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "c7c480cb24a743238e8ba047a00541c8",
+      "protocol": "chat_completions",
       "source_answer_sha256": "cf4f2ca843cf121b478ff54da15faaf6023d431f5c830623559838dcc722e72a",
       "attempt_history": [
         {
@@ -39,7 +42,8 @@
           "request_id": "c7c480cb24a743238e8ba047a00541c8",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -48,6 +52,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "e575ed1cabf9498699d58075102c2b63",
+      "protocol": "chat_completions",
       "source_answer_sha256": "850842a2b9913c637ef6bebe4dd0ec3a683a94b6b52f6820ce31df1581cd1ecf",
       "attempt_history": [
         {
@@ -55,7 +60,8 @@
           "request_id": "e575ed1cabf9498699d58075102c2b63",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -64,6 +70,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "1ba0e77494f94952bd41edd99ebd2253",
+      "protocol": "chat_completions",
       "source_answer_sha256": "6164ccc23471faa0c96ed11176b2faa9fdaf3a71ea73bb82c7b66741c0fa90a0",
       "attempt_history": [
         {
@@ -71,7 +78,8 @@
           "request_id": "1ba0e77494f94952bd41edd99ebd2253",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -80,6 +88,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "141bdc3eed3e4fb18bc4c49930b4517e",
+      "protocol": "chat_completions",
       "source_answer_sha256": "688072b4acb78089ccfa6b11968e0d2d38c45d55981a5ede6582764d64507dc3",
       "attempt_history": [
         {
@@ -87,7 +96,8 @@
           "request_id": "141bdc3eed3e4fb18bc4c49930b4517e",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -96,6 +106,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "d90c55d9243143ee83ca1facae726855",
+      "protocol": "chat_completions",
       "source_answer_sha256": "1c0691931d0342eb4b7c43af0a6fadc75f84ebdb5cc80d697d1b25d41009c953",
       "attempt_history": [
         {
@@ -103,7 +114,8 @@
           "request_id": "d90c55d9243143ee83ca1facae726855",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -112,6 +124,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "01090a67d7434479b92c525f990553d3",
+      "protocol": "chat_completions",
       "source_answer_sha256": "08db4d0bc4100025a5d428e9070dd5c937c6a8580fbff8827e491d899beaec77",
       "attempt_history": [
         {
@@ -119,7 +132,8 @@
           "request_id": "01090a67d7434479b92c525f990553d3",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -128,6 +142,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "6ed460b6943b4c8fb7c0eab1bfe372fc",
+      "protocol": "chat_completions",
       "source_answer_sha256": "c74c37e6619aaa69baa575e0ae35feecddc81c84e0e70f1acd8602b0e74cb19c",
       "attempt_history": [
         {
@@ -135,7 +150,8 @@
           "request_id": "6ed460b6943b4c8fb7c0eab1bfe372fc",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -144,6 +160,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "69081df1660c43fab430bea5d52b37dd",
+      "protocol": "chat_completions",
       "source_answer_sha256": "0b8a007c0deb9f4662470c095dd65b54df99b26c274cc8cdaaf139cb964da002",
       "attempt_history": [
         {
@@ -151,7 +168,8 @@
           "request_id": "69081df1660c43fab430bea5d52b37dd",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null,
@@ -188,6 +206,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "5d57e19c19944d22a9e61b1e8d51686d",
+      "protocol": "chat_completions",
       "source_answer_sha256": "9fee8426be7776d80c40c095b7efadc17f0c60d86cf0c1c947776eab0df26593",
       "attempt_history": [
         {
@@ -195,7 +214,8 @@
           "request_id": "5d57e19c19944d22a9e61b1e8d51686d",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null,
@@ -231,6 +251,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "dffda8e062ff45a9baa8151d69b990ee",
+      "protocol": "chat_completions",
       "source_answer_sha256": "ddc483df2939b0d9115260d410c15724f2185af26241eaba6f4411a7ff7c3872",
       "attempt_history": [
         {
@@ -238,7 +259,8 @@
           "request_id": "dffda8e062ff45a9baa8151d69b990ee",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null,
@@ -271,6 +293,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "18c212a33f694cbc8e23996526b9cb06",
+      "protocol": "chat_completions",
       "source_answer_sha256": "3d19f358db29b1698342fc4f2eb95a927ac68dee1a6952401fa6a03574db292b",
       "attempt_history": [
         {
@@ -278,7 +301,8 @@
           "request_id": "18c212a33f694cbc8e23996526b9cb06",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null,
@@ -304,6 +328,7 @@
       "status": "complete_response",
       "run_id": "20261204T111004465897Z-1ce8f5da",
       "request_id": "85553177c5d94803a05da52e10fb7955",
+      "protocol": "chat_completions",
       "source_answer_sha256": "0d46ee43ff03034d1af7d39d0be71c7739a1dc908929128f2576ac0142d82eae",
       "attempt_history": [
         {
@@ -311,14 +336,16 @@
           "request_id": "d2acccb48c98488c83f4f639a71ff5f3",
           "status": "failed",
           "error_type": "output_limit",
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         },
         {
           "run_id": "20261204T111004465897Z-1ce8f5da",
           "request_id": "85553177c5d94803a05da52e10fb7955",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null,
@@ -356,6 +383,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "a1157b4c3cf143f7b89a4ca50bb95ecb",
+      "protocol": "chat_completions",
       "source_answer_sha256": "ed7876a9f9621c21bc5025c45cab178257bd9c567e2cd34d8939f4c57a2d0129",
       "attempt_history": [
         {
@@ -363,7 +391,8 @@
           "request_id": "a1157b4c3cf143f7b89a4ca50bb95ecb",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null,
@@ -398,35 +427,74 @@
       "extraction_policy": "mechanical-only-no-code-repair"
     },
     "coding-c07": {
-      "status": "pending_recovery",
+      "status": "protocol_recovery_running",
       "attempt_history": [
         {
           "run_id": "20261204T054133880789Z-22e7ee6e",
           "request_id": "2d4a26b227f04206b736875cc9f47b08",
           "status": "failed",
           "error_type": "empty_response",
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
+        },
+        {
+          "run_id": "20261204T153515280483Z-29e71c77",
+          "request_id": "99c6923ecf5541328de09fb24c15c638",
+          "status": "failed",
+          "error_type": "incomplete_stream",
+          "http_status": 200,
+          "protocol": null
         }
       ],
-      "official_score": null
+      "official_score": null,
+      "partial_run_id": "20261204T153515280483Z-29e71c77",
+      "partial_request_id": "99c6923ecf5541328de09fb24c15c638",
+      "partial_answer_sha256": "d4b679e5d58491078456618de72fce5ca42a745d955c48eec1c7684230f9fe8c",
+      "partial_artifact_complete": false,
+      "recorded_error_type": "incomplete_stream",
+      "upstream_error": {
+        "type": "server_error",
+        "message": "unknown error, 999 (1000)",
+        "http_code": "500"
+      }
     },
     "coding-c08": {
-      "status": "pending_recovery",
+      "status": "protocol_recovery_running",
       "attempt_history": [
         {
           "run_id": "20261204T054133880789Z-22e7ee6e",
           "request_id": "25410c881e3f4423b0638223bad16cf2",
           "status": "failed",
           "error_type": "stream_read_error",
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
+        },
+        {
+          "run_id": "20261204T153515280462Z-b4f58be4",
+          "request_id": "8da4e5c5679e4dc59968b44ff48a7325",
+          "status": "failed",
+          "error_type": "incomplete_stream",
+          "http_status": 200,
+          "protocol": null
         }
       ],
-      "official_score": null
+      "official_score": null,
+      "partial_run_id": "20261204T153515280462Z-b4f58be4",
+      "partial_request_id": "8da4e5c5679e4dc59968b44ff48a7325",
+      "partial_answer_sha256": "5c640aee004cebb1e6a552f375a8301683e4cf4cd7c9808f88501b2683ee379b",
+      "partial_artifact_complete": false,
+      "recorded_error_type": "incomplete_stream",
+      "upstream_error": {
+        "type": "server_error",
+        "message": "unknown error, 999 (1000)",
+        "http_code": "500"
+      }
     },
     "multimodal-mm01": {
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "8020467a629849b69fcf6289e9318b9d",
+      "protocol": "chat_completions",
       "source_answer_sha256": "f5ceb47a926ea70f4d32868bd04ca47d9de588751115b58e18330bf24333c5e1",
       "attempt_history": [
         {
@@ -434,7 +502,8 @@
           "request_id": "8020467a629849b69fcf6289e9318b9d",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -443,6 +512,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "3ff076361fec4850a7ec76361c15a453",
+      "protocol": "chat_completions",
       "source_answer_sha256": "7f8773d5a030f848bce4c27a74cc8a6be0042a38af0bc7e8d7bc9f21d36388f6",
       "attempt_history": [
         {
@@ -450,7 +520,8 @@
           "request_id": "3ff076361fec4850a7ec76361c15a453",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -459,6 +530,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "b30dbcfacd1c486ebeb8e67d46f5ab12",
+      "protocol": "chat_completions",
       "source_answer_sha256": "38e7130b0a2cfb20e2f3065fb7c48c16363be38f067b1b6c9163e6d98c843de8",
       "attempt_history": [
         {
@@ -466,7 +538,8 @@
           "request_id": "b30dbcfacd1c486ebeb8e67d46f5ab12",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null
@@ -475,6 +548,7 @@
       "status": "complete_response",
       "run_id": "20261204T054133880789Z-22e7ee6e",
       "request_id": "55d036c928fb49b8b6d180ee5a9801e3",
+      "protocol": "chat_completions",
       "source_answer_sha256": "4a595ecea986cf57359b40876b0c93eeb9f8885a752eb7c5e5f67d8cc101ea0f",
       "attempt_history": [
         {
@@ -482,7 +556,8 @@
           "request_id": "55d036c928fb49b8b6d180ee5a9801e3",
           "status": "success",
           "error_type": null,
-          "http_status": 200
+          "http_status": 200,
+          "protocol": null
         }
       ],
       "official_score": null

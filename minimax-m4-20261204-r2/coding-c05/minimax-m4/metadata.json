@@ -2,6 +2,7 @@
   "status": "complete_response",
   "run_id": "20261204T111004465897Z-1ce8f5da",
   "request_id": "85553177c5d94803a05da52e10fb7955",
+  "protocol": "chat_completions",
   "source_answer_sha256": "0d46ee43ff03034d1af7d39d0be71c7739a1dc908929128f2576ac0142d82eae",
   "attempt_history": [
     {
@@ -9,14 +10,16 @@
       "request_id": "d2acccb48c98488c83f4f639a71ff5f3",
       "status": "failed",
       "error_type": "output_limit",
-      "http_status": 200
+      "http_status": 200,
+      "protocol": null
     },
     {
       "run_id": "20261204T111004465897Z-1ce8f5da",
       "request_id": "85553177c5d94803a05da52e10fb7955",
       "status": "success",
       "error_type": null,
-      "http_status": 200
+      "http_status": 200,
+      "protocol": null
     }
   ],
   "official_score": null,
