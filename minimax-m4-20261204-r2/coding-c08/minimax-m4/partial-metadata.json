@@ -1,5 +1,5 @@
 {
-  "status": "protocol_recovery_running",
+  "status": "technical_failure",
   "attempt_history": [
     {
       "run_id": "20261204T054133880789Z-22e7ee6e",
@@ -22,6 +22,14 @@
       "request_id": "ee052ffa20394909b767da8c37631a92",
       "status": "failed",
       "error_type": "incomplete_stream",
+      "http_status": 200,
+      "protocol": "anthropic_messages"
+    },
+    {
+      "run_id": "20261204T170220776219Z-a9b704c2",
+      "request_id": "a9b704c25d6c45879b59037e8327ffcd",
+      "status": "failed",
+      "error_type": "transport_error",
       "http_status": 200,
       "protocol": "anthropic_messages"
     }
