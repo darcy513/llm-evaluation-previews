@@ -32,6 +32,14 @@
       "error_type": "transport_error",
       "http_status": 200,
       "protocol": "anthropic_messages"
+    },
+    {
+      "run_id": "20261206T052936236732Z-6c2ec9a2",
+      "request_id": "6c2ec9a2b237455d8fd3b0615c3db549",
+      "status": "failed",
+      "error_type": "transport_error",
+      "http_status": 200,
+      "protocol": "anthropic_messages"
     }
   ],
   "official_score": null,

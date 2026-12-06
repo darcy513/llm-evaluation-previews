@@ -48,9 +48,13 @@
   ],
   "browser_runtime_review": "partial_interaction_review",
   "core_function_status": "partial",
-  "reviewed_at": "2026-12-05",
+  "reviewed_at": "2026-12-06",
+  "draft_score": 8.5,
+  "draft_score_status": "proposed_pending_user_review",
   "known_defects": [
-    "Route YUL -> PAR references a missing city and is skipped"
+    "Route YUL -> PAR references a missing city and is skipped",
+    "Hidden city and route layers still participate in picking",
+    "Year slider width 129 px does not align with tick region width 633 px"
   ],
   "artifact_file": "index.html",
   "extraction_policy": "mechanical-only-no-code-repair"

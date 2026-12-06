@@ -39,7 +39,46 @@ official statistics. Successful switching is not verification of those values.
 
 ## Remaining Review
 
-Direct canvas city picking, route/country hover details, all route geography,
+As of the initial 2026-12-05 review, direct canvas city picking, route/country hover details, all route geography,
 long-session stability and visual scoring remain unverified. The city popup above
 was opened through the ranking list. This is partial interaction acceptance, not
 a claim that every rubric item passed.
+
+## Follow-Up Review (2026-12-06)
+
+- Direct canvas clicking opened Berlin's popup, with coordinates and all metrics.
+- The route tooltip showed AF276, LAX -> PAR, distance, aircraft and weekly volume.
+- An unobstructed country region showed Uzbekistan, GDP, population, flights and rank.
+- Disabling city lights visibly removed the nighttime light texture.
+- Turning off city and route layers does not stop picking those hidden objects.
+  With both layers off, the canvas still opened Riyadh's popup and displayed
+  the FRA -> NBO route tooltip. The dispatch in `pickAt` checks cities and routes
+  before countries without checking whether their layers are enabled.
+- The year slider has a rendered width of 129 px while its tick region is 633 px.
+  The current year label and data update, but slider positions do not line up
+  with the displayed year ticks.
+- Screenshot: `review-hidden-layer-20261206.png`.
+
+## Proposed Score (Not Official)
+
+Suggested score: **8.5 / 10**, subject to user review.
+
+| Rubric Component | Proposed Points |
+| --- | ---: |
+| Earth texture, atmosphere, rotation | 1.5 / 1.5 |
+| City placement | 1.0 / 1.0 |
+| Route arcs and animation | 1.3 / 1.5 |
+| Heat rendering | 1.0 / 1.0 |
+| Navigation and information interaction | 1.0 / 1.5 |
+| Metrics and timeline | 1.2 / 1.5 |
+| Day/night and city lights | 1.0 / 1.0 |
+| Single HTML, ESM and stability | 0.5 / 1.0 |
+
+Deductions reflect the skipped route, hidden-layer picking and timeline layout.
+The stability component is conservative because full long-session coverage is
+absent and the mobile panel initially obscures much of the globe. Unverified
+coverage is not a claim of a demonstrated runtime failure. Metrics are explicitly
+approximate demonstration data, not independently verified official statistics.
+
+All route geography and long-session stability remain unverified. No KU write,
+ranking change, official score or repair of the original code was performed.
