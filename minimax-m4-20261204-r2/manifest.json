@@ -4,7 +4,7 @@
   "model": "MiniMax-M4",
   "bank_id": "model-evaluation-20260815",
   "question_bank_revision": "7f3a6f8ca05550f1c91ce6e8b55db225c108b1a0",
-  "generated_at": "2026-12-06T11:13:37.816995+00:00",
+  "generated_at": "2026-12-06T13:22:26.957963+00:00",
   "requested_reasoning_effort": "max",
   "effective_reasoning_effort": "unconfirmed_no_upstream_echo",
   "extraction_policy": "mechanical-only-no-code-repair",
@@ -529,14 +529,22 @@
           "error_type": "transport_error",
           "http_status": 200,
           "protocol": "anthropic_messages"
+        },
+        {
+          "run_id": "20261206T124408624944Z-c25bf5be",
+          "request_id": "c25bf5be46f84e4da8c89c3ece5a3c00",
+          "status": "failed",
+          "error_type": "output_limit",
+          "http_status": 200,
+          "protocol": "anthropic_messages"
         }
       ],
       "official_score": null,
-      "partial_run_id": "20261204T161243870033Z-ee052ffa",
-      "partial_request_id": "ee052ffa20394909b767da8c37631a92",
-      "partial_answer_sha256": "cc52a7319a9e537accb42a8f519aa119a896a4615b79d2d95b4d5e8f9f990eed",
+      "partial_run_id": "20261206T124408624944Z-c25bf5be",
+      "partial_request_id": "c25bf5be46f84e4da8c89c3ece5a3c00",
+      "partial_answer_sha256": "8478ccb7dcdcffbb45f532b933a4e3b1823928828b3ebde667b425bc19c71f2f",
       "partial_artifact_complete": false,
-      "recorded_error_type": "incomplete_stream",
+      "recorded_error_type": "output_limit",
       "upstream_error": null
     },
     "multimodal-mm01": {
